@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/5ba80394-db27-4018-9cac-82d50b5f18c8
+
 # ShopAssist-AI — E-Commerce Customer Support LLM Chatbot
 
 Fine-tuning **Qwen2.5-1.5B-Instruct** with **LoRA** and **QLoRA (4-bit NF4)** on the **Bitext Customer Support** dataset, comparing model performance with automatic & human evaluation, and deploying the winning model with **vLLM**.
@@ -6,6 +10,8 @@ Fine-tuning **Qwen2.5-1.5B-Instruct** with **LoRA** and **QLoRA (4-bit NF4)** on
 
 ## 1. Live Demo
 - [Watch Live Demo (`live_demo.mp4`)](live_demo.mp4) — Live local inference of the fine-tuned **LoRA** model handling account creation, refund requests, and order cancellations.
+
+https://github.com/user-attachments/assets/8f1cc77a-8675-4988-adbb-b215c45c5cf7
 
 ---
 
