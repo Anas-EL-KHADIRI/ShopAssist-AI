@@ -4,7 +4,12 @@ Fine-tuning **Qwen2.5-1.5B-Instruct** with **LoRA** and **QLoRA (4-bit NF4)** on
 
 ---
 
-## 1. Project Overview
+## 1. Live Demo
+- [Watch Live Demo (`live_demo.mp4`)](live_demo.mp4) — Live local inference of the fine-tuned **LoRA** model handling account creation, refund requests, and order cancellations.
+
+---
+
+## 2. Project Overview
 - **Base Model**: `Qwen/Qwen2.5-1.5B-Instruct` (1.54B parameters, 28 layers, 1,536 hidden size, 12 Q-heads / 2 KV-heads GQA, 151,936 vocab)
 - **Dataset**: `bitext/Bitext-customer-support-llm-chatbot-training-dataset` (26,872 conversations, 11 categories, 27 balanced intents)
 - **Hardware**: NVIDIA GeForce RTX 4090 (24 GB VRAM)
